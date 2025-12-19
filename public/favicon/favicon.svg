@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1174)"><rect width="1000" height="1000" fill="#000000"></rect><g transform="matrix(1.3671875,0,0,1.3671875,150,325)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="256"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 256">
+  <style>
+    /* Light mode: white background, dark shapes */
+    @media (prefers-color-scheme: light) {
+      rect.background { fill: #fff; }
+      path { fill: #111; }
+    }
+    /* Dark mode: black background, white shapes */
+    @media (prefers-color-scheme: dark) {
+      rect.background { fill: #000; }
+      path { fill: #fff; }
+    }
+  </style>
+
+  <!-- background rectangle -->
+  <rect class="background" width="512" height="256"></rect>
+
+  <!-- cute pixelated heart -->
+  <path d="
+      M10 0h20v10H10V0Z
+      M40 0h20v10H40V0Z
+      M0 10h10v10H0V10Z
+      M10 10h20v10H10V10Z
+      M30 10h10v10H30V10Z
+      M40 10h20v10H40V10Z
+      M60 10h10v10H60V10Z
+      M0 20h10v10H0V20Z
+      M10 20h50v10H10V20Z
+      M60 20h10v10H60V20Z
+      M0 30h70v10H0V30Z
+      M10 40h50v10H10V40Z
+      M20 50h30v10H20V50Z
+      M30 60h10v10H30V60Z
+  "></path>
+</svg></svg></g></g><defs><clipPath id="SvgjsClipPath1174"><rect width="1000" height="1000" x="0" y="0" rx="350" ry="350"></rect></clipPath></defs></svg>
